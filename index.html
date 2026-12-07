@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Premium personal developer portfolio showcasing web development, AI and machine learning projects." />
+  <meta name="theme-color" content="#0B0F19" />
+  <title>Developer Portfolio — Code & Intelligence</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23EA6C36'/%3E%3Ctext x='50' y='67' font-size='48' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23fff'%3E%26lt;%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="dark">
+  <!-- Skip link for keyboard users -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Decorative background canvas -->
+  <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="#home" class="logo" aria-label="Home">
+        <span class="logo__mark">&lt;/&gt;</span>
+        <span class="logo__text">Dev<span class="logo__text--accent">folio</span></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu" role="menubar">
+        <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+        <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
+        <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+        <li role="none"><a href="#experience" class="nav-link" role="menuitem">Experience</a></li>
+        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn--primary nav-cta">Let's Talk</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero__container">
+        <div class="hero__content reveal" data-reveal="left">
+          <span class="eyebrow">Hello, I'm a developer</span>
+          <h1 id="hero-heading" class="hero__title">
+            Building Digital Experiences Through <span class="text-accent">Code & Intelligence.</span>
+          </h1>
+          <p class="hero__desc">
+            I am passionate about web development and artificial intelligence, transforming ideas into meaningful digital solutions through creative design, programming, and intelligent technologies.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary btn--lg">Explore My Work</a>
+            <a href="#contact" class="btn btn--outline btn--lg">Contact Me</a>
+          </div>
+          <div class="hero__badges" aria-label="Areas of focus">
+            <span class="hero__badge">Web Development</span>
+            <span class="hero__badge">AI & Machine Learning</span>
+            <span class="hero__badge">Problem Solving</span>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" data-reveal="right">
+          <div class="hero__image-wrap">
+            <div class="hero__image-glow"></div>
+            <img src="assets/profile-placeholder.jpg" alt="Professional portrait placeholder — replace with your own photograph" class="hero__image" width="600" height="600" />
+            <div class="hero__tags" aria-hidden="true">
+              <span class="hero__tag hero__tag--1">HTML</span>
+              <span class="hero__tag hero__tag--2">CSS</span>
+              <span class="hero__tag hero__tag--3">JavaScript</span>
+              <span class="hero__tag hero__tag--4">Python</span>
+              <span class="hero__tag hero__tag--5">React</span>
+              <span class="hero__tag hero__tag--6">Machine Learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">About Me</span>
+          <h2 id="about-heading" class="section__title">Passionate About Technology, Development & Innovation</h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__text reveal" data-reveal="left">
+            <p>
+              I am an aspiring developer with a strong interest in web development, artificial intelligence, and machine learning. I enjoy learning new technologies, solving programming problems, and developing projects that combine creativity with practical functionality.
+            </p>
+            <p>
+              My goal is to continuously improve my technical abilities and build meaningful digital solutions that solve real-world problems.
+            </p>
+          </div>
+
+          <div class="about__cards">
+            <article class="info-card reveal" data-reveal="up" style="--delay:0ms">
+              <span class="info-card__number">01</span>
+              <h3 class="info-card__title">Creative Development</h3>
+              <p class="info-card__text">Building clean and user-friendly digital interfaces.</p>
+            </article>
+            <article class="info-card reveal" data-reveal="up" style="--delay:120ms">
+              <span class="info-card__number">02</span>
+              <h3 class="info-card__title">AI & Machine Learning</h3>
+              <p class="info-card__text">Exploring intelligent systems and predictive models.</p>
+            </article>
+            <article class="info-card reveal" data-reveal="up" style="--delay:240ms">
+              <span class="info-card__number">03</span>
+              <h3 class="info-card__title">Continuous Learning</h3>
+              <p class="info-card__text">Improving technical knowledge through practical projects.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">Capabilities</span>
+          <h2 id="skills-heading" class="section__title">My Technical Skills</h2>
+          <p class="section__subtitle">Technologies and concepts I have explored. Skill levels are editable placeholders.</p>
+        </div>
+
+        <div class="skills__grid">
+          <!-- Frontend -->
+          <article class="skill-card reveal" data-reveal="up">
+            <div class="skill-card__head">
+              <span class="skill-card__icon" aria-hidden="true">🖥️</span>
+              <h3 class="skill-card__title">Frontend Development</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-item__name">HTML5</span>
+                <div class="skill-bar" role="img" aria-label="HTML5 skill level 85 percent"><span class="skill-bar__fill" style="--level:85%"></span></div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-item__name">CSS3</span>
+                <div class="skill-bar" role="img" aria-label="CSS3 skill level 80 percent"><span class="skill-bar__fill" style="--level:80%"></span></div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-item__name">JavaScript</span>
+                <div class="skill-bar" role="img" aria-label="JavaScript skill level 75 percent"><span class="skill-bar__fill" style="--level:75%"></span></div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-item__name">React</span>
+                <div class="skill-bar" role="img" aria-label="React skill level 60 percent"><span class="skill-bar__fill" style="--level:60%"></span></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Programming & Backend -->
+          <article class="skill-card reveal" data-reveal="up" style="--delay:120ms">
+            <div class="skill-card__head">
+              <span class="skill-card__icon" aria-hidden="true">⚙️</span>
+              <h3 class="skill-card__title">Programming & Backend</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-item__name">Python</span>
+                <div class="skill-bar" role="img" aria-label="Python skill level 80 percent"><span class="skill-bar__fill" style="--level:80%"></span></div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-item__name">JavaScript</span>
+                <div class="skill-bar" role="img" aria-label="JavaScript skill level 75 percent"><span class="skill-bar__fill" style="--level:75%"></span></div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-item__name">MERN Stack (project exploration)</span>
+                <div class="skill-bar" role="img" aria-label="MERN Stack skill level 50 percent"><span class="skill-bar__fill" style="--level:50%"></span></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- AI/ML -->
+          <article class="skill-card reveal" data-reveal="up" style="--delay:240ms">
+            <div class="skill-card__head">
+              <span class="skill-card__icon" aria-hidden="true">🧠</span>
+              <h3 class="skill-card__title">AI & Machine Learning</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Machine Learning fundamentals</span>
+              <span class="skill-tag">Artificial Neural Networks</span>
+              <span class="skill-tag">Random Forest</span>
+              <span class="skill-tag">Logistic Regression</span>
+              <span class="skill-tag">XGBoost</span>
+              <span class="skill-tag">LSTM</span>
+            </div>
+          </article>
+
+          <!-- Data Analysis -->
+          <article class="skill-card reveal" data-reveal="up" style="--delay:360ms">
+            <div class="skill-card__head">
+              <span class="skill-card__icon" aria-hidden="true">📊</span>
+              <h3 class="skill-card__title">Data Analysis</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Data Cleaning</span>
+              <span class="skill-tag">Data Preprocessing</span>
+              <span class="skill-tag">Feature Engineering</span>
+              <span class="skill-tag">RSI</span>
+              <span class="skill-tag">MACD</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">Portfolio</span>
+          <h2 id="projects-heading" class="section__title">Projects That Showcase My Work</h2>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-reveal="up">
+            <div class="project-card__media">
+              <div class="project-illustration project-illustration--ai" role="img" aria-label="Abstract stock prediction dashboard illustration">
+                <div class="chart-line"></div>
+                <div class="chart-dot"></div>
+                <div class="chart-bars">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+              <span class="project-card__category">Artificial Intelligence / Machine Learning</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Pakistan Stock Exchange Prediction System</h3>
+              <p class="project-card__desc">
+                A machine learning-based stock prediction project designed to analyze historical Pakistan Stock Exchange data and predict the next-day UP/DOWN movement of individual company stocks.
+              </p>
+              <ul class="project-card__workflow">
+                <li>Historical stock data collection</li>
+                <li>Data cleaning using Python</li>
+                <li>Data preprocessing and analysis</li>
+                <li>Feature engineering &amp; technical indicators (RSI, MACD)</li>
+                <li>Model training &amp; next-day prediction</li>
+                <li>Python API + web-based dashboard</li>
+              </ul>
+              <div class="project-card__tags">
+                <span>Python</span><span>Machine Learning</span><span>Logistic Regression</span><span>Random Forest</span><span>XGBoost</span><span>LSTM</span>
+              </div>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm" data-modal="project-1">View Details</button>
+                <a href="#" class="btn btn--ghost btn--sm" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-reveal="up" style="--delay:150ms">
+            <div class="project-card__media">
+              <div class="project-illustration project-illustration--gym" role="img" aria-label="Abstract gym website interface illustration">
+                <div class="gym-card"></div>
+                <div class="gym-ring"></div>
+              </div>
+              <span class="project-card__category">Frontend Web Development</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Responsive Gym Website</h3>
+              <p class="project-card__desc">
+                A modern gym website interface focused on professional visual design, responsive layouts, navigation, and attractive hero sections.
+              </p>
+              <div class="project-card__tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm" data-modal="project-2">View Details</button>
+                <a href="#" class="btn btn--ghost btn--sm" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-reveal="up" style="--delay:300ms">
+            <div class="project-card__media">
+              <div class="project-illustration project-illustration--portfolio" role="img" aria-label="Abstract portfolio website interface illustration">
+                <div class="port-window"></div>
+                <div class="port-block"></div>
+              </div>
+              <span class="project-card__category">Web Development</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Personal Portfolio Website</h3>
+              <p class="project-card__desc">
+                A personal portfolio website designed to present technical skills, projects, and professional information through an accessible and visually appealing interface.
+              </p>
+              <div class="project-card__tags">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+              </div>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm" data-modal="project-3">View Details</button>
+                <a href="#" class="btn btn--ghost btn--sm" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Journey Section -->
+    <section class="experience section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">Journey</span>
+          <h2 id="experience-heading" class="section__title">My Journey</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline__line" aria-hidden="true"></div>
+
+          <article class="timeline__item reveal" data-reveal="left">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2023 — 2027</span>
+              <h3 class="timeline__title">University Education</h3>
+              <p class="timeline__org">Abdul Wali Khan University Mardan</p>
+              <p class="timeline__text">Pursuing a degree related to computer science and software development. Edit this text to reflect your actual program and current year.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--right reveal" data-reveal="right">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2026</span>
+              <h3 class="timeline__title">Relevant Coursework</h3>
+              <p class="timeline__org">Web Development</p>
+              <p class="timeline__text">Studied programming fundamentals, web technologies, data structures, and human-computer interaction principles.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal" data-reveal="left">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2025, 2026</span>
+              <h3 class="timeline__title">Personal Development Projects</h3>
+              <p class="timeline__org">Independent Learning</p>
+              <p class="timeline__text">Built web interfaces and machine learning experiments to apply classroom concepts to real-world-style problems.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--right reveal" data-reveal="right">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">Ongoing</span>
+              <h3 class="timeline__title">Continuous Technical Learning</h3>
+              <p class="timeline__org">Self-Directed Study</p>
+              <p class="timeline__text">Exploring frontend frameworks, backend systems, and AI/ML libraries through documentation, tutorials, and hands-on practice.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Working Approach Section -->
+    <section class="approach section" id="approach" aria-labelledby="approach-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">Process</span>
+          <h2 id="approach-heading" class="section__title">How I Approach Development</h2>
+        </div>
+
+        <div class="approach__grid">
+          <article class="approach-card reveal" data-reveal="up" style="--delay:0ms">
+            <span class="approach-card__number">01</span>
+            <h3 class="approach-card__title">Understand</h3>
+            <p>Understand the problem and user requirements.</p>
+          </article>
+          <article class="approach-card reveal" data-reveal="up" style="--delay:100ms">
+            <span class="approach-card__number">02</span>
+            <h3 class="approach-card__title">Plan</h3>
+            <p>Organize the project structure and select appropriate technologies.</p>
+          </article>
+          <article class="approach-card reveal" data-reveal="up" style="--delay:200ms">
+            <span class="approach-card__number">03</span>
+            <h3 class="approach-card__title">Develop</h3>
+            <p>Build the solution with clean and organized code.</p>
+          </article>
+          <article class="approach-card reveal" data-reveal="up" style="--delay:300ms">
+            <span class="approach-card__number">04</span>
+            <h3 class="approach-card__title">Improve</h3>
+            <p>Test, evaluate, and continuously improve the final product.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__info reveal" data-reveal="left">
+            <span class="eyebrow">Get in Touch</span>
+            <h2 id="contact-heading" class="section__title">Let's Build Something Together</h2>
+            <p class="contact__desc">
+              Have a project idea, collaboration opportunity, or simply want to connect? Feel free to reach out.
+            </p>
+
+            <address class="contact__details">
+              <a href="mailto:[YOUR EMAIL ADDRESS]" class="contact__detail">
+                <span class="contact__icon" aria-hidden="true">✉️</span>
+                <span><strong>Email</strong>[YOUR EMAIL ADDRESS]</span>
+              </a>
+              <a href="tel:[YOUR PHONE NUMBER]" class="contact__detail">
+                <span class="contact__icon" aria-hidden="true">📞</span>
+                <span><strong>Phone</strong>[YOUR PHONE NUMBER]</span>
+              </a>
+              <div class="contact__detail">
+                <span class="contact__icon" aria-hidden="true">📍</span>
+                <span><strong>Location</strong>Pakistan</span>
+              </div>
+            </address>
+
+            <div class="contact__social">
+              <a href="#" class="social-link" target="_blank" rel="noopener" aria-label="GitHub (edit link)">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.286-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.835 2.807 1.305 3.492.998.108-.776.42-1.305.763-1.605-2.665-.305-5.467-1.334-5.467-5.93 0-1.31.468-2.382 1.235-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23.96-.267 1.98-.4 3-.405 1.02.005 2.04.138 3 .405 2.29-1.552 3.297-1.23 3.297-1.23.653 1.652.242 2.873.118 3.176.77.838 1.233 1.91 1.233 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.103.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .32.218.694.825.577C20.565 21.795 24 17.298 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="social-link" target="_blank" rel="noopener" aria-label="LinkedIn (edit link)">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.024-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact__form reveal" data-reveal="right" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required autocomplete="name" />
+              <span class="form-error" id="name-error" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required autocomplete="email" />
+              <span class="form-error" id="email-error" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="Project collaboration" required />
+              <span class="form-error" id="subject-error" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-input form-input--textarea" rows="5" placeholder="Tell me about your project..." required></textarea>
+              <span class="form-error" id="message-error" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg btn--full" id="submit-btn">
+              <span class="btn__text">Send Message</span>
+              <span class="btn__loader" aria-hidden="true"></span>
+            </button>
+            <div class="form-status" id="form-status" aria-live="polite" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container footer__container">
+      <div class="footer__brand">
+        <a href="#home" class="logo logo--footer" aria-label="Back to top">
+          <span class="logo__mark">&lt;/&gt;</span>
+          <span class="logo__text">Dev<span class="logo__text--accent">folio</span></span>
+        </a>
+        <p class="footer__intro">Aspiring web developer and AI enthusiast building creative, user-focused digital experiences.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer__social">
+        <a href="#" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+        <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 My Portfolio. All Rights Reserved.</p>
+        <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modals -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel">
+      <button type="button" class="modal__close" data-close-modal aria-label="Close project details">&times;</button>
+      <h3 class="modal__title" id="modal-title"></h3>
+      <div class="modal__body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
